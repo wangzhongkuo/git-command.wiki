@@ -1,0 +1,130 @@
+## 常用命令
+
+- git status -s : 紧凑格式状态报告
+
+```
+$ git status -s
+   M README             //该文件被修改了，但是没有add
+  MM Rakefile           //修改后add，add后又修改了
+  A  lib/git.rb         //新添加的文件，并且已经add
+  M  lib/simplegit.rb   //该文件修改了，并且已经add
+  ?? LICENSE.txt        //新创建的文件，还没有被git跟踪         
+```
+- git diff : 比较已经add之前与add之后的区别，并不能比较commit后的
+```
+ public class VivoTest extends Adapter {
+-       String uri = "/api/PayNotify/VV/500006/";
++       String uri = "/api/PayNotify/VV/500006/" ;
+        String game_id = "500006";
+        Validator v;
+
+```
+
+- git rm --cached README.MD ：从暂存区移除，但不删除文件
+
+- git rm README.MD ：从暂存区移除，并且删除磁盘文件
+
+- git mv ：移动文件
+
+```
+ git mv conf/games.properties doc/
+
+ renamed:    conf/games.properties -> doc/games.properties //需要commit
+
+```
+
+- git log -p -2 ：显示最近两次提交的内容差异
+
+- git log --stat ：查看每次提交的简略信息统计
+
+- git commit --amend ：覆盖最近一次提交
+
+```
+$ git commit -m 'commit 1.txt'
+$ git add 2.txt
+$ git commit --amend
+```
+
+- git reset HEAD 3.txt : 取消暂存，即取消add，但不会影响任何时间对该文件的修改
+
+- git checkout -- conf/3.txt ：撤销队3.txt的修改到，真正修改了文件
+
+```
+$ cat 3.txt
+333
+
+$ vim 3.txt
+333
+333
+
+$ git status 
+modified:    con/3.txt
+
+$ git checkout -- con/3.txt
+
+$ cat 3.txt
+333
+```
+
+- git remote -v : 会显示需要读写远程仓库使用的 Git 保存的简写与其对应的 URL
+
+```
+$ git remote -v
+origin  ssh://wangzhongkuo@172.16.100.90:29418/users/wangzhongkuo (fetch)
+origin  ssh://wangzhongkuo@172.16.100.90:29418/users/wangzhongkuo (push)
+```
+
+- git remote add pb https://github.com/paulboone/ticgit 添加一个远程Git仓库，并且以pd为alias
+
+- git clone "url" : 添加为远程库，并且默认以origin为简写，自动设置本地 master 分支跟踪克隆的远程仓库的 master 分支
+
+- git fetch origin ：会从origin远程库抓取所有最新推送的内容，并不能自动合并
+
+- git pull 通常会从最初克隆的服务器上抓取数据并自动尝试合并到当前所在的分支
+
+- git push origin master 推送到远程仓库
+
+- git remote show origin 查看远程仓库
+
+- git tag -a v1.0 -m 'my version 1.0' : 打标签
+
+- git tag : 显示历史标签
+
+- git show v1.0 : 显示指定标签内容
+
+- git reset --hard <commit_id> : 回退本地库版本，会修改文件，即所有文件内容将回到回退版本 
+
+- git reflog : 显示版本号变更记录
+
+```
+$ git reflog
+43561d1 HEAD@{0}: reset: moving to 43561d1c0d0f47edcadc3de0d1c0aec2df80cb23
+516e3a2 HEAD@{1}: reset: moving to 516e3a24aa73be9e4e192d7f5885624cf6ae6af2
+43561d1 HEAD@{2}: reset: moving to 43561d1c0d0f47edcadc3de0d1c0aec2df80cb23
+516e3a2 HEAD@{3}: reset: moving to 516e3a24aa73be9e4e192d7f5885624cf6ae6af2
+516e3a2 HEAD@{4}: reset: moving to HEAD
+516e3a2 HEAD@{5}: reset: moving to HEAD
+516e3a2 HEAD@{6}: commit: 提交4.txt修改
+bcd31a9 HEAD@{7}: commit: 修改3.txt
+fe97ce5 HEAD@{8}: commit: commit 3.txt
+5d1ffd4 HEAD@{9}: commit (amend): commit the 1.txt
+62a5f34 HEAD@{10}: commit: commit the 1.txt
+dd7c1d7 HEAD@{11}: commit: after mv
+43561d1 HEAD@{12}: commit: commit 1
+11b4bdb HEAD@{13}: commit (initial): 初始导入，hello world
+
+$ git reset --hard HEAD@{6}
+HEAD is now at 516e3a2 提交4.txt修改
+
+```
+
+
+
+
+
+
+
+
+
+
+
