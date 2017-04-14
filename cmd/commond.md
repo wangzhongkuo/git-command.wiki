@@ -117,4 +117,3 @@ $ git reset --hard HEAD@{6}
 HEAD is now at 516e3a2 提交4.txt修改
 
 ```
-22222222222222
