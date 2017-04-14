@@ -57,7 +57,7 @@ $ vim 3.txt
 333
 333
 
-$ git status 
+$ git status
 modified:    con/3.txt
 
 $ git checkout -- con/3.txt
@@ -92,7 +92,7 @@ origin  ssh://wangzhongkuo@172.16.100.90:29418/users/wangzhongkuo (push)
 
 - git show v1.0 : 显示指定标签内容
 
-- git reset --hard <commit_id> : 回退本地库版本，会修改文件，即所有文件内容将回到回退版本 
+- git reset --hard <commit_id> : 回退本地库版本，会修改文件，即所有文件内容将回到回退版本
 
 - git reflog : 显示版本号变更记录
 
@@ -117,14 +117,4 @@ $ git reset --hard HEAD@{6}
 HEAD is now at 516e3a2 提交4.txt修改
 
 ```
-
-
-
-
-
-
-
-
-
-
-
+22222222222222
