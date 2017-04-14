@@ -1,6 +1,6 @@
 ## 常用命令
 
-- git status -s : 紧凑格式状态报告22
+- git status -s : 紧凑格式状态报告
 
 ```
 $ git status -s
@@ -10,7 +10,10 @@ $ git status -s
   M  lib/simplegit.rb   //该文件修改了，并且已经add
   ?? LICENSE.txt        //新创建的文件，还没有被git跟踪         
 ```
+
 - git diff : 比较已经add之前与add之后的区别，并不能比较commit后的
+
+
 ```
  public class VivoTest extends Adapter {
 -       String uri = "/api/PayNotify/VV/500006/";
