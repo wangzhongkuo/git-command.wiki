@@ -120,3 +120,11 @@ $ git reset --hard HEAD@{6}
 HEAD is now at 516e3a2 提交4.txt修改
 
 ```
+
+- git config --global user.name "github's Name" : Git全局配置用户名
+
+- git config --global user.email "github@xx.com" ：Git全局配置邮箱
+  
+- git config user.name "github's Name" : Git当前仓库配置用户名 
+
+- git config user.email "github@xx.com" ：Git当前仓库配置邮箱
