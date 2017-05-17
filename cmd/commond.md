@@ -135,6 +135,8 @@ HEAD is now at 516e3a2 提交4.txt修改
 
 - git pull : 更新远程库所有最新提交到本地(默认自动合并)
 
+- git stash list : 查看所有stash
+
 - git stash pop : 合并最新的stash 即stash@{0}
 
 - git stash pop --index stash@{3} ：合并指定的stash
