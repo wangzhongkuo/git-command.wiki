@@ -128,3 +128,17 @@ HEAD is now at 516e3a2 提交4.txt修改
 - git config user.name "github's Name" : Git当前仓库配置用户名 
 
 - git config user.email "github@xx.com" ：Git当前仓库配置邮箱
+
+### 本地修改未提交时如何pull
+
+- git stash save "message" : Save your local modifications to a new stash and roll them back to HEAD (in the working tree and in the index)将本地未修改的文件进行保存,并且所有文件回到HEAD版本（即本地的最后commit版本）
+
+- git pull : 更新远程库所有最新提交到本地(默认自动合并)
+
+- git stash pop : 合并最新的stash 即stash@{0}
+
+- git stash pop --index stash@{3} ：合并指定的stash
+
+- git stash pop stash@{3} : 合并指定的stash
+
+- git pull -X theres : 远程库内容覆盖本地内容
