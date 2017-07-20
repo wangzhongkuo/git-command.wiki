@@ -79,6 +79,8 @@ origin  ssh://wangzhongkuo@172.16.100.90:29418/users/wangzhongkuo (push)
 
 - git remote add pb https://github.com/paulboone/ticgit 添加一个远程Git仓库，并且以pd为alias
 
+- git remote set-url origin ssh://wangzhongkuo@172.16.***.***:***/sdk-agent 修改远程仓库地址
+
 - git clone "url" : 添加为远程库，并且默认以origin为简写，自动设置本地 master 分支跟踪克隆的远程仓库的 master 分支
 
 - git fetch origin ：会从origin远程库抓取所有最新推送的内容，并不能自动合并
