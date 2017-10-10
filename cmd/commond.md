@@ -40,6 +40,10 @@ $ git status -s
 
 - git log --stat ：查看每次提交的简略信息统计
 
+- git show <commit_id> : 查看某个提交版本的具体修改内容
+
+- git show <commit_id> <file> : 查看某个提交版本中指定file的修改内容
+
 - git commit --amend ：覆盖最近一次提交
 
 ```
@@ -146,3 +150,10 @@ HEAD is now at 516e3a2 提交4.txt修改
 - git stash pop stash@{3} : 合并指定的stash
 
 - git pull -X theres : 远程库内容覆盖本地内容
+
+### 回退单个文件
+- git reset ea0a19c86012861468f822d1a47e5850d019a92c src/main/java/com/feiliu/sdk/adapter/Validator_Tencent.java
+- git checkout src/main/java/com/feiliu/sdk/adapter/Validator_Tencent.java
+- git reset 单个文件时，是将该文件的指定commit版本回退至缓存区，但工作目录中的内容并不会回退（修改为回退版本）
+- git checkout 单个文件，将工作目录中文件的修改更新为缓存区内的文件内容（相当于撤销相对于缓存区文件的修改）
+
