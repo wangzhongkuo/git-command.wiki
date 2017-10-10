@@ -42,7 +42,7 @@ $ git status -s
 
 - git show <commit_id> : 查看某个提交版本的具体修改内容
 
-- git show <commit_id>  <file> : 查看某个提交版本中指定file的修改内容
+- git show <commit_id> <test.java> : 查看某个提交版本中指定file的修改内容
 
 - git commit --amend ：覆盖最近一次提交
 
