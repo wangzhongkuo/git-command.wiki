@@ -137,7 +137,7 @@ HEAD is now at 516e3a2 提交4.txt修改
 
 ### 本地修改未提交时如何pull
 
-- git stash save "message" : Save your local modifications to a new stash and roll them back to HEAD (in the working tree and in the index)将本地未修改的文件进行保存,并且所有文件回到HEAD版本（即本地的最后commit版本）
+- git stash save "message" : Save your local modifications to a new stash and roll them back to HEAD (in the working tree and in the index)将本地未提交的文件进行保存,并且所有文件回滚到HEAD版本（即本地的最后commit版本）
 
 - git pull : 更新远程库所有最新提交到本地(默认自动合并)
 
