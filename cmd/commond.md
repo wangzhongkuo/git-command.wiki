@@ -38,6 +38,12 @@ $ git status -s
 
 - git log -p -2 ：显示最近两次提交的内容差异
 
+- git log -p file : 查看file文件的历史就该记录
+
+- gitk file : 图形化查看file文件的历史修改记录
+
+- git log --pretty=oneline file : 单行显示file文件的历史提交记录
+
 - git log --stat ：查看每次提交的简略信息统计
 
 - git show <commit_id> : 查看某个提交版本的具体修改内容
