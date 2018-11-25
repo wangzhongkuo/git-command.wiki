@@ -163,3 +163,9 @@ HEAD is now at 516e3a2 提交4.txt修改
 - git reset 单个文件时，是将该文件的指定commit版本回退至缓存区，但工作目录中的内容并不会回退（修改为回退版本）
 - git checkout 单个文件，将工作目录中文件的修改更新为缓存区内的文件内容（相当于撤销相对于缓存区文件的修改）
 
+
+### 如何回滚已经push到远程仓库的commit
+- git revert HEAD : 撤销最近一次提交，但是HEAD会继续向前，即：将最后一次修改还原并提交
+- 修改、再次提交本地
+- git push origin master:master
+
